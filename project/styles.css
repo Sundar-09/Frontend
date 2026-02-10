@@ -1,0 +1,300 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+
+
+#uniq{
+    display: flex;
+    list-style-type: none;
+    justify-content: right;
+    padding: 10px 20px;
+    border: 10px;
+    position: fixed;
+    right: 0;
+}
+
+
+
+
+
+#ri{
+  top: 0;
+  bottom: 0;
+  margin: 10px;
+  position: fixed;
+
+}
+li{
+    border: 2px solid black;
+    padding: 7px;
+    color: black;
+  
+
+    margin: 15px;
+}
+
+li:hover{
+    color: white;
+    background-color: darkred;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.resize{
+    width: 100%;
+    object-fit: cover;
+    height: 70vh;
+    overflow: hidden;
+    
+
+
+}
+.resize{
+  margin-right: 5%;
+}
+
+
+.container{
+    padding: 20px;
+
+    margin: 5px;
+}
+
+h2{
+    text-align: start;
+    color: black;
+}
+ .container h5{
+    display: flex;
+    justify-content: right;
+    align-items: end;
+    margin-top: -40px;
+    
+}
+
+
+.container01 img{
+  width: 80px;
+  min-height: 65px;
+  background-color: grey;
+}
+
+
+
+.start{
+
+    border: 2px solid black;
+    color: white;
+    background-color: red;
+    padding: 5px;
+    margin: 90px;
+    align-items: center;
+
+    
+    
+}
+
+
+
+/* Brands  */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f2f2f2;
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.logos {
+  overflow: hidden;
+  padding: 30px 0;
+  background: white;
+  white-space: nowrap;
+  position: relative;
+}
+
+.logos:before,
+.logos:after {
+  position: absolute;
+  top: 0;
+  width: 250px;
+  height: 100%;
+  content: "";
+  z-index: 2;
+}
+
+.logos:before {
+  left: 0;
+  background: linear-gradient(to left, rgba(255, 255, 255, 0), white);
+}
+
+.logos:after {
+  right: 0;
+  background: linear-gradient(to right, rgba(255, 255, 255, 0), white);
+}
+
+.logos:hover .logos-slide {
+  animation-play-state: paused;
+}
+
+.logos-slide {
+  display: inline-block;
+  animation: 65s slide infinite linear;
+}
+
+.logos-slide img {
+  height: 50px;
+  margin: 0 40px;
+}
+
+
+
+
+
+
+
+
+
+
+ /* Product Categories Styles */ 
+.hover-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: #f9f9f9;
+}
+
+.hover-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.icon-wrapper {
+    width: 80px;
+    height: 80px;
+    border: 2px solid #ddd;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.hover-card:hover .icon-wrapper {
+    border-color: var(--primary-red);
+}
+
+/* Swiper Overrides */
+.swiper-pagination-bullet-active {
+    background-color: var(--primary-red) !important;
+}
+
+.swiper-pagination {
+    bottom: 0 !important;
+}
+
+/* Ensure images in swiper don't break layout */
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* Why we want to choose */
+
+.carousel-item {
+  padding: 15px;
+}
+
+.card {
+  margin: 10px;
+}
+
+
+
+/* comtact Us */
+
+/* ===== Tell Us What You Need ===== */
+.contact-section {
+  background: #fff;
+}
+
+.section-title {
+  font-weight: 700;
+  position: relative;
+  padding-left: 30px;
+}
+
+.section-title::before {
+  content: "";
+  width: 20px;
+  height: 3px;
+  background: red;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.contact-info li {
+  margin-bottom: 15px;
+  font-size: 15px;
+  color: #444;
+}
+
+.contact-info i {
+  color: red;
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.contact-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 6px;
+}
+
+.contact-form .form-control {
+  padding: 12px;
+  font-size: 14px;
+}
+
+.contact-form button {
+  padding: 12px;
+  font-weight: 600;
+}
+
+
+
+/* Footer in css */
+
+
+/* Footer */
+footer {
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section-title {
+    padding-left: 30px;
+    font-size: 20px;
+  }
+}
+
+
+
